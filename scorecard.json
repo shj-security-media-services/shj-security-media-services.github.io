@@ -1,32 +1,24 @@
 {
-  "at": "2026-12-21T10:57:57Z",
+  "at": "2026-12-28T11:59:49Z",
   "commit": "04952eb082893e25246851da3fa552ef5d2afce3",
   "score": 5.4,
-  "run": "https://github.com/shj-security-media-services/shj-security-media-services.github.io/actions/runs/50785344944",
+  "run": "https://github.com/shj-security-media-services/shj-security-media-services.github.io/actions/runs/52290298044",
   "checks": [
     {
       "name": "CI-Tests",
       "score": -1
     },
     {
-      "name": "Code-Review",
-      "score": 0
-    },
-    {
       "name": "Dangerous-Workflow",
       "score": 10
-    },
-    {
-      "name": "Maintained",
-      "score": 0
     },
     {
       "name": "Binary-Artifacts",
       "score": 10
     },
     {
-      "name": "SAST",
-      "score": 10
+      "name": "Code-Review",
+      "score": 0
     },
     {
       "name": "Packaging",
@@ -37,12 +29,24 @@
       "score": 10
     },
     {
+      "name": "SAST",
+      "score": 10
+    },
+    {
+      "name": "Maintained",
+      "score": 0
+    },
+    {
       "name": "Security-Policy",
       "score": 10
     },
     {
       "name": "Pinned-Dependencies",
       "score": 10
+    },
+    {
+      "name": "License",
+      "score": 0
     },
     {
       "name": "CII-Best-Practices",
@@ -53,7 +57,7 @@
       "score": 10
     },
     {
-      "name": "License",
+      "name": "Dependency-Update-Tool",
       "score": 0
     },
     {
@@ -65,16 +69,12 @@
       "score": 0
     },
     {
-      "name": "Dependency-Update-Tool",
+      "name": "Branch-Protection",
       "score": 0
     },
     {
       "name": "Contributors",
       "score": 3
-    },
-    {
-      "name": "Branch-Protection",
-      "score": 0
     }
   ]
 }
